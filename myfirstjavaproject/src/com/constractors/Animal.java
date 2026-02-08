@@ -11,6 +11,9 @@ public class Animal {
 		//this("harrier");//callin 1 arg
 		this(4,"mahi");//calling two arg
 		System.out.println("no arg constructor");
+		System.out.println("no arg constructor");
+		System.out.println("no arg constructor");
+
 	}
 
 	Animal(String breed) {
