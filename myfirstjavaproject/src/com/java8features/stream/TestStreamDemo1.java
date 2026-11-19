@@ -33,7 +33,8 @@ public class TestStreamDemo1 {
 
 		Stream<Integer> s = l.stream();
 
-		List<Integer> l1 = s.filter(i -> i % 2 == 0).collect(Collectors.toList());
+		List<Integer> l1 = s.filter(i -> i % 2 == 0)
+				           .collect(Collectors.toList());
 		System.out.println(l1);
 
 	}

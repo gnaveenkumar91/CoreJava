@@ -17,6 +17,7 @@ public class TestCollectionDemo19 {
 //		ss.add("apple");//java.lang.ClassCastException:
 //		ss.add("Cat");
 //		ss.add("Banana");
+		//ss.add(null);//java.lang.NullPointerException
 		
 		System.out.println(ss);
 		System.out.println(ss.first());//10

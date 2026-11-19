@@ -4,7 +4,7 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
-//LambdaExpressions vs Collections related Compartor 
+//LambdaExpressions vs Collections related Compartor -->customizedorder
 public class TestJ8Demo7 {
 
 	public static void main(String[] args) {

@@ -13,7 +13,7 @@ public  class stract extends Test1 {
 	public static void main(String[] args) {
 		System.out.println("hello abstract");
 	}
-   // @Override
+   //@Override
 	void method2() {
 		System.out.println("method2 called");
 	}

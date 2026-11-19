@@ -38,7 +38,7 @@ public class TestCollectionDemo1 {
 //        for(String s:names) {
 //        	System.out.println(s);
 //        }
-        
+        //Type safety: The method add(Object) belongs to the raw type Collection. References to generic type Collection<E> should be parameterized
         Collection c1=new ArrayList();
         c1.add("AmmaBanagaruThalli");
         c1.add(1);

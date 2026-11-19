@@ -1,5 +1,6 @@
 package com.collectionsframework;
 
+import java.util.HashMap;
 import java.util.IdentityHashMap;
 import java.util.Map;
 //HashMap vs IdentityHashMap
@@ -9,7 +10,7 @@ public class TestMapDemo4 {
 
 	public static void main(String[] args) {
 		  System.out.println("main method started");
-         // Map<String,String>m1=new HashMap<>();
+         //Map<String,String>m1=new HashMap<>();
           Map<String,String>m1=new IdentityHashMap<>();
           
 //          String s1="srikanth";//101

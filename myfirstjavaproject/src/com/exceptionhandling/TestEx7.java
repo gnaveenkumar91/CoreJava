@@ -15,11 +15,12 @@ public class TestEx7 {
 		catch(ArrayIndexOutOfBoundsException e) {
 			System.err.println("in catch");
 			System.err.println(e.toString());
-		}
-		
-		for(int i=0;i<a.length;i++) {
+			
+		}for(int i=0;i<a.length;i++) {
 			System.out.println(a[i]);
 		}
+		
+		
 		
 		System.out.println("main method ended");
 

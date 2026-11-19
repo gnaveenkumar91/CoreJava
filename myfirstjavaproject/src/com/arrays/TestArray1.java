@@ -4,9 +4,9 @@ public class TestArray1 {
 
 	public static void main(String[] args) {
 		System.out.println("---------int values--------");
-		//declaration
+		//declaration-->LHS
 		int [] num;
-		//creation
+		//creation-->RHS
 		num=new int[3];
 		//assignment
 		num[0]=10;
@@ -41,6 +41,7 @@ public class TestArray1 {
 		boolean[]b=new boolean[3];
 		b[0]= true;
 		b[1]=false;
+		
 		for(int i=0;i<b.length;i++) {
 			System.out.println(b[i]);
 			

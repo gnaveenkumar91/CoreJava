@@ -15,10 +15,10 @@ public class TestEx12 {
 		} catch (Exception e) {
 			System.err.println("in catch");
 			System.err.println(e.toString());
+			sc.nextLine();
 		}
-		
+//		
 		System.out.println("enter a name : ");
-		sc.next();
 		String s=sc.next();
 
 		try {

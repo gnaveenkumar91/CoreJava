@@ -1,6 +1,6 @@
 package com.operators;//interview
 //logical opearators && || !---->boolean expression
-//logical && work for  boolean expression not for numbers
+//logical && work for boolean expression not for numbers
 
 //bitwise operators & | ^
 public class TestOpDemo8 {

@@ -5,7 +5,7 @@ class Test1 extends Thread {
 	@Override
 	public void run() {
 		for (int i = 0; i < 10; i++) {
-			Thread.yield();
+			//Thread.yield();
 			System.out.println("Child Thread");
 		}
 	}
@@ -18,6 +18,7 @@ public class TestThreadDemo6 {
 		Test1 t = new Test1();
 		t.start();
 		for (int i = 0; i < 10; i++) {
+			Thread.yield();
 			System.out.println("Main Thread");
 		}
 	}

@@ -14,6 +14,7 @@ public class TestCollectionDemo7 {
 		l1.add("microservices");
 		
 		l1.remove("spring");
+		System.out.println(l1.indexOf("j2se"));
 		System.out.println(l1.get(l1.indexOf("j2se")));
 		System.out.println(l1.get(3));
 	//	System.out.println(l1.get(5)); java.lang.IndexOutOfBoundsException

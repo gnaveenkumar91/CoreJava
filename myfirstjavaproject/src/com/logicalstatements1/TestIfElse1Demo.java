@@ -15,7 +15,7 @@ public class TestIfElse1Demo {
 		System.out.println("hello good evening");
 		}
 		System.out.println("hello good afternoon");
-	    System.out.println("mai method ended");
+	    System.out.println("main method ended");
 
 	}
 

@@ -14,8 +14,8 @@ public class TestExCh29 {
 		ResultSet rs = null;
 		try {
 			// step1: Loading the Driver class
-			// Class.forName("com.exceptionhandling.TestExCh29");
-			// System.out.println("TestExCh29 class has been loaded successfully");
+//			Class.forName("com.exceptionhandling.TestExCh29");
+//			 System.out.println("TestExCh29 class has been loaded successfully");
 			// Returns the Class object associated with the class or interface with the
 			// given string name
 			// Reflection API:Loading the classes from secondary memory to primary memory
@@ -38,12 +38,19 @@ public class TestExCh29 {
 				System.out.println(rs.getInt(3));
 				System.out.println("--------------------");
 			}
+		}catch (SQLException e) {
+		    System.out.println("Exception handled!");
+		    System.out.println(e.getMessage());
 		}
 		// step5:closing the connection
 		finally {
-			rs.close();
-			stmt.close();
-			con.close();
+		    try {
+		        if (rs != null) rs.close();
+		        if (stmt != null) stmt.close();
+		        if (con != null) con.close();
+		    } catch (SQLException e) {
+		        e.printStackTrace();
+		    }
 		}
 		
 		System.out.println("main method ended");

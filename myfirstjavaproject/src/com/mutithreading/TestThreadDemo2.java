@@ -6,7 +6,7 @@ public class TestThreadDemo2 extends Thread {
 		System.out.println("main method started!");
 		TestThreadDemo2 t=new TestThreadDemo2();
 		t.start();
-		//t.start();//java.lang.IllegalThreadStateException
+		//t.start();//java.lang.IllegalThreadStateException 
         for(int i=0;i<10;i++) {
         	System.out.println("main : "+i);
         }

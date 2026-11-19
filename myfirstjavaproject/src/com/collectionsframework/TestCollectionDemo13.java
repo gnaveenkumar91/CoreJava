@@ -20,11 +20,13 @@ public class TestCollectionDemo13 {
 		v.addElement(30);
 		v.addElement(40);
 		v.addElement(2);
-
-		// System.out.println(v.size());
+		
+		System.out.println(v);
+	    System.out.println(v.capacity());
+		System.out.println(v.size());
 		Enumeration<Integer> en = v.elements();
 		while (en.hasMoreElements()) {
-			System.out.println(en.nextElement());
+			System.out.print(en.nextElement()+" ");
 		}
 
 	}

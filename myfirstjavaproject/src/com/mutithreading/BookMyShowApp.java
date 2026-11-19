@@ -7,10 +7,10 @@ class BookMySeats {
 	synchronized void bookMySeats(int seats) {
 
 		if (seats <= totalTickets) {
-			System.out.println("Tickets Booked Successfully!!!" +seats);
+			System.out.println("Tickets Booked Successfully!!!" + seats);
 			totalTickets = totalTickets - seats;
 			System.out.println("Remaining tickets availability : " + totalTickets);
-		}else {
+		} else {
 			System.out.println("Tickets have been sold out");
 			System.out.println("The available tickets are : " + totalTickets);
 		}
@@ -38,7 +38,7 @@ public class BookMyShowApp extends Thread {
 		BookMyShowApp p2 = new BookMyShowApp();
 		p2.seats = 8;
 		p2.start();
-		
+
 		BookMyShowApp p3 = new BookMyShowApp();
 		p3.seats = 5;
 		p3.start();

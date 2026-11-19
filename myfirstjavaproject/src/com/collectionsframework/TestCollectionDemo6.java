@@ -15,11 +15,12 @@ public class TestCollectionDemo6 {
        l.add(10);
        l.add(7);
        l.add(45);
-       l.add(1,8);
+       l.add(1,8);//add at specific index
+       //System.out.println(l);
        
-       l.set(2, null);
+       l.set(2, null);//replace element
        
-       System.out.println(l.get(5));
+       System.out.println(l.get(5));//retrieve element
        
        l.add(10);
        l.add(null);

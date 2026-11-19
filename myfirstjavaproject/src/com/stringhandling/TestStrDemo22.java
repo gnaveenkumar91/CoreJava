@@ -10,12 +10,13 @@ public class TestStrDemo22 {
 
 	}
 
-	static void add(int... a) {
+	static void add(int... b) {
 		int sum=0;
-		for(int n:a) {
+		for(int n:b) {
 			sum=sum+n;
 		}
 		System.out.println("Sum : " +sum);
 	}
-
+	
+	
 }

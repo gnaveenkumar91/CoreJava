@@ -16,8 +16,8 @@ public class TestStrDemo21 {
 		System.out.println(s2.isEmpty());//false
 		System.out.println(s2.isBlank());//true
 		
-		System.out.println(s3.isEmpty());//java.lang.NullPointerException:
-		System.out.println(s3.isBlank());//
+		//System.out.println(s3.isEmpty());//java.lang.NullPointerException:
+		//System.out.println(s3.isBlank());//
 
 	}
 

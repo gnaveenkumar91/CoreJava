@@ -54,7 +54,7 @@ public class TestJ8Demo11 {
 		Student s1 = new Student(1, 99.9, "naveen");
 		Student s2 = new Student(2, 67.8, "ram");
 		Student s3 = new Student(3, 35.9, "samba");
-		Student s4 = new Student(4, 26.7, "lavanya");
+		Student s4 = new Student(4, 25.7, "lavanya");
 
 		Student[] listOfStudents = { s1, s2, s3, s4 };
 		for (Student s : listOfStudents) {

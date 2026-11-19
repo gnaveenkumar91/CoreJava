@@ -6,7 +6,7 @@ import java.util.Scanner;
 //6,28,496,8128
 //perfect number-->sum of factors is equals to the given number
 //input: 6
-// output: 1+2+3=6-->perfect numbe-->true
+// output: 1+2+3=6-->perfect number-->true
 public class TestLpDemo6 {
 	
 

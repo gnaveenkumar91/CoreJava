@@ -2,10 +2,10 @@ package com.javaintro;
 
 public class TestDemo5 {
 //	 static TestDemo5 t1=new  TestDemo5();
-//	TestDemo5 t1=new  TestDemo5();
+	//TestDemo5 t1=new  TestDemo5();
 	{
 		
-//		 TestDemo5 t=new  TestDemo5();
+   //	 TestDemo5 t=new  TestDemo5();
 		System.out.println("instance block1 called");
 	}
 	{

@@ -1,7 +1,7 @@
 package com.exceptionhandling;
 
 import java.util.Scanner;
-//throw keyword-->used to trowing the execeptions instead of jvm explicitly
+//throw keyword-->used to throwing the execeptions explicitly instead of jvm 
 public class TestExCh30 {
 
 	public static void main(String[] args) {

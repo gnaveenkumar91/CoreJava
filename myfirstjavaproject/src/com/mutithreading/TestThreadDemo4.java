@@ -16,8 +16,9 @@ public class TestThreadDemo4 extends Thread {
 	}
 	@Override
 	public void run() {
-		System.out.println(Thread.currentThread());
+		//System.out.println(Thread.currentThread());//Thread-0
 		Thread.currentThread().setName("honey");
+		System.out.println(Thread.currentThread());
 		System.out.println("Name : " + Thread.currentThread().getName());
 	}
 

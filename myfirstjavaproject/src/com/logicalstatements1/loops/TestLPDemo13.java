@@ -25,7 +25,7 @@ public class TestLPDemo13 {
 		System.out.println("enter a num");
 		int n=s.nextInt();
 		
-		for(int i=100;i<=n;i++) {
+		for(int i=1;i<=n;i++) {
 			if(isPrime(i)) {
 				System.out.println(i + " ");
 			}

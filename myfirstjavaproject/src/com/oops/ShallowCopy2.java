@@ -11,7 +11,6 @@ class Student implements Cloneable {
 
 	@Override // use for child classes
 	protected Object clone() throws CloneNotSupportedException {
-		// TODO Auto-generated method stub
 		return super.clone();
 	}
 }

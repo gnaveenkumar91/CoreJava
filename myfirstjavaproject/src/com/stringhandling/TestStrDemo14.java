@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class TestStrDemo14 {
 
 	public static void main(String[] args) {
-		System.out.println("w elcome to Vcube Login page");
+		System.out.println("welcome to Vcube Login page");
 		Scanner sc = new Scanner(System.in);
 		System.out.println("enter a username :");
 		String uname = sc.next();

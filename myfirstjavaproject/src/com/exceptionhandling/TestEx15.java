@@ -23,7 +23,8 @@ public class TestEx15 {
 
 		} catch (NullPointerException ne) {
 			System.err.println("in catch ne");
-		} catch (Exception e) {
+		} 
+		catch (Exception e) {
 			System.err.println("in Catch E");
 			System.out.println(e.toString());
 		}

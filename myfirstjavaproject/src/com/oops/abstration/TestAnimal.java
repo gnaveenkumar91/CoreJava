@@ -5,11 +5,11 @@ public class TestAnimal {
 		System.out.println("main method started");
 //      Cannot instantiate the type Animal 
 //      bcz we cannot create obj to the interface
-//     Animal a =new Animal();
+//    Animal a =new Animal();
 		System.out.println("-------cat related info-------");
 		Animal c = new Cat(); // we can create obj to child &stores the in interface reference //upcasting
 								// abstaction & dynamic dispatching
-		// Cat c = new Cat();
+		// Cat c1= new Cat();
 		c.eat();// hiding the implentation
 		System.out.println(c.sound());
 		c.walk();

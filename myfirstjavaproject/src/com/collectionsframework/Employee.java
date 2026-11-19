@@ -1,5 +1,5 @@
 package com.collectionsframework;
-
+//comparable
 public class Employee implements Comparable<Employee> {
 	int eid;
 	String ename;

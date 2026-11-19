@@ -9,12 +9,12 @@ public class TestCollectionDemo17 {
 
 	public static void main(String[] args) {
 		Map<Integer,String> h=new HashMap<>();
-		h.put(7, "Dhoni");
-		h.put(18, "Kohli");
-		h.put(45, "Rohit");
-		h.put(1, "Rahul");
-		h.put(33, "Harhik");
-		h.put(7, "Srikanth");
+		h.put(7, "Dhoni");//7
+		h.put(18, "Kohli");//2
+		h.put(45, "Rohit");//13
+		h.put(1, "Rahul");//1
+		h.put(33, "Harhik");//1
+		h.put(7, "Srikanth");//7
 		System.out.println(h);
 		
 		System.out.println("-----------------------");
@@ -34,7 +34,7 @@ public class TestCollectionDemo17 {
 	    s.add(33);//1
 	    s.add(36);//4
 	    s.add(40);//8
-	    s.add(50);
+	    s.add(50);//2
 	    s.add(60);
 	    s.add(4);
 	    s.add(7);
@@ -57,7 +57,7 @@ public class TestCollectionDemo17 {
 	
 	    s1.add(null);//
 	    s1.add(null);//
-	    s1.add(null);//
+	    System.out.println(s1.add(null));//false
 	    System.out.println(s1);
 	    
 

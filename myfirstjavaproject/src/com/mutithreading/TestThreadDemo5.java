@@ -20,6 +20,7 @@ public class TestThreadDemo5 extends Thread {
 	@Override
 	public void run() {
 		//TestThreadDemo5.currentThread().setPriority(MIN_PRIORITY);
+		//TestThreadDemo5.currentThread().setPriority(NORM_PRIORITY);
 		TestThreadDemo5.currentThread().setPriority(1);
 		System.out.println(TestThreadDemo5.currentThread());
 		for (int i = 0; i <= 100; i++) {

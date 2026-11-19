@@ -5,7 +5,7 @@ class Parent1 {
 		System.out.println("hello method ");
 	}
 }
-class Child1 extends Parent{
+class Child1 extends Parent1{
 	int j=20;
 	void hello1() {
 		System.out.println("hello1 called");

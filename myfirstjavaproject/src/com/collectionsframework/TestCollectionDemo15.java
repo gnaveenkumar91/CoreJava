@@ -16,10 +16,10 @@ public class TestCollectionDemo15 {
 		l.add(102);
 		l.add(105);
 		l.add(101);
-		for(int i=0;i<l.size();i++) {   //stack overflow
-			System.out.println(l.get(i));
-			l.add(3);
-		}
+//		for(int i=0;i<l.size();i++) {  // java.lang.OutOfMemoryError
+//			System.out.println(l.get(i));
+//			l.add(3);
+//		}
 
 		System.out.println("*************failfast*******************");
 
@@ -30,9 +30,9 @@ public class TestCollectionDemo15 {
 		}
 		Iterator<Integer> l1 = l.iterator();
 		while (l1.hasNext()) {
-//			l.add(109); //java.util.ConcurrentModificationException
+         //		l.add(109); //java.util.ConcurrentModificationException
 			System.out.println(l1.next());
-			// l.add(109);
+			//l.add(109);
 		}
 		
 		
@@ -51,10 +51,11 @@ public class TestCollectionDemo15 {
 			//list.add(222);
 			
 		}
-		Iterator<Integer> list2=list.iterator();
-		while(list2.hasNext()) {
-			System.out.println(list2.next());
-		}
+		System.out.println(list);
+//		Iterator<Integer> list2=list.iterator();
+//		while(list2.hasNext()) {
+//			System.out.println(list2.next());
+//		}
 
 	}
 

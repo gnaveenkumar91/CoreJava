@@ -16,7 +16,7 @@ public class TestCollection2 {
 		//c.clear();
 		
 		System.out.println(c.remove(900));
-		//System.out.println(c.removeAll(c));
+		//System.out.println(c.removeAll(c));//remove matching elements from collection1 and 2
 	
 		System.out.println(c);
 		

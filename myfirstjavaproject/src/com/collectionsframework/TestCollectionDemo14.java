@@ -17,7 +17,7 @@ public class TestCollectionDemo14 {
 		s.push("SPRING Boot");
       
 		System.out.println(s);
-		System.out.println(s.search("JDBC"));
+		System.out.println(s.search("Spring"));//return position if it is empty returns -1
 		System.out.println(s.peek());
 		System.out.println(s.pop());
 		System.out.println(s.peek());

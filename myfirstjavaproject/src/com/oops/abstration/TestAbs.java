@@ -14,6 +14,8 @@ public  abstract class TestAbs implements TestIN1  {
 	}
 	//abstarct
 	abstract void hello();
+	
+	
     //override methods from interface
 	@Override
 	public void method1() {

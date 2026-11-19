@@ -17,7 +17,7 @@ public class TestJ8Demo14 {
 		BiPredicate<Integer, Integer> bp1 = (i1, i2) -> i1 * i2 % 2 == 0;
 		System.out.println(bp1.test(9, 10));
 		System.out.println(bp1.test(9, 5));
-
+        System.out.println("********************");
 		BiFunction<String, String, Integer> bif1 = (s1, s2) -> s1.length() + s2.length();
 		System.out.println(bif1.apply("Naveen", "Golla"));
 

@@ -4,7 +4,7 @@ public class TestStrDemo13 {
 
 	public static void main(String[] args) {
 		System.out.println("main method started");
-		String[] names = { "Abhishek", "Tilak", "naveen", "Padmalatha", "Mallesh","Ramesh","Srikanth" };
+		String[] names = { "Abhishek", "Tilak", "naveen", "Padmalatha", "Mallesh","Ramesh","Srikanth","kavitha" };
         
 		for (String name : names) {
 			if (name.toLowerCase().contains("a")) {

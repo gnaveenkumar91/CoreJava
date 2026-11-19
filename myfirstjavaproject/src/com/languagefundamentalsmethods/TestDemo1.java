@@ -3,7 +3,7 @@ package com.languagefundamentalsmethods;
 public class TestDemo1 {
 	
 	
-    //no returntype+ no with argments-->main metod
+    //no returntype+ no  argments-->main metod
 	public static void main(String[] args) {
 		System.out.println("main method");
 		staticmethod();

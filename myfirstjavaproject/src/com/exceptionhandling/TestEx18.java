@@ -9,7 +9,7 @@ public class TestEx18 {
 		}
 		catch(Exception e) {
 			System.out.println(e.toString());
-			//return;
+			return;
 		}
 		finally {
 			System.out.println("finally");

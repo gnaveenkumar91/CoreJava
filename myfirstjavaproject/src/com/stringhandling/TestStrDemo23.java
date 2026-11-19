@@ -8,7 +8,7 @@ public class TestStrDemo23 {
 		String str3 = "Vcube";
 		String str4 = "Java is Simple";
 		
-		String nstr=String.join("-", str1,str2,str3,str4,"Hello Golla","goog morning");
+		String nstr=String.join("-", str1,str2,str3,str4,"Hello Golla","good morning");
         System.out.println(nstr);
 	}
 

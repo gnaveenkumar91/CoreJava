@@ -21,7 +21,7 @@ public class TestEmployee {
 		// e1.eid=10;
 		// private data we cant access outsie of the class
 		// Direct Access-->we should stop the data
-//		 System.out.println(e1.eid);
+      // System.out.println(e1.eid);
 //		System.out.println(e1.name);
 //		System.out.println(e1.phone);
 //		System.out.println(e1.salary);

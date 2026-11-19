@@ -4,7 +4,7 @@ public class DataTypesDemo1 {
 	//1 byte=8 bits =-128 to 127
 	byte b=127;
 	//type mismatches connot covert into int to byte
-    //byte b=(byte)256;//explicit type casting
+    byte b1=(byte) 256;//explicit type casting
 	
 	//type mismaatches connot covert into int to short
 	short s=(short)32768;//32767;//explicit type casting
@@ -32,11 +32,14 @@ public class DataTypesDemo1 {
 		//whenever we create object then all instance data will be loading into the heap memory
 		DataTypesDemo1 t1=new DataTypesDemo1();
 		System.out.println(t1.b);
+		System.out.println(t1.b1);
 		System.out.println(t1.s);
 		System.out.println(t1.i);
 		System.out.println(t1.l);
 		System.out.println(t1.f);
 		System.out.println(t1.d);
+		
+		System.out.println("--------------------------");
 		System.out.println(t1.c);
 		System.out.println(t1.c1);
 		System.out.println(t1.c2);

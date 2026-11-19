@@ -12,7 +12,7 @@ public class TestCollectionDemo8 {
 		
 //		l.add(0,10);
 //		System.out.println(l);
-		
+//		
 		l.add(10);
 		l.add(20);
 		l.add(30);

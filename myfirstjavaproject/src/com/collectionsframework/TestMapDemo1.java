@@ -21,7 +21,7 @@ public class TestMapDemo1 {
 		names.put(null, "j2ee");
 		names.put(5, null);
 		names.put(6, null);
-		System.out.println(names.put(44, "Abhishek"));//null
+		System.out.println(names.put(44, "Abhishek"));//null-->old value associated with key-->if no old values returns null-->Output → null--->maps added new ->44=Abhishek
 		System.out.println(names.put(1, "ravi"));//rahul
 		System.out.println(names);
 		

@@ -12,6 +12,7 @@ public class TestEx19 {
 			System.exit(0); // stop the finally block execution
 		} 
 		finally {
+			//System.exit(0);
 			System.out.println("finally");
 		}
 		System.out.println("main method ended");

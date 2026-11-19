@@ -14,14 +14,15 @@ public class TestStrDemo18 {
 		System.out.println(t.toString());// 2a84aee7
 		int a = 0x2a84aee7;
 		System.out.println(a);
-		System.out.println(System.identityHashCode(t));
-		System.out.println(t.hashCode());
-
+		System.out.println(System.identityHashCode(t));//Object class:
+		System.out.println(t.hashCode()); //hashCode() == identityHashCode()
+		
+System.out.println("----------------------");
 		String s = new String("sri");// s r i
 		System.out.println(s);
 		System.out.println(s.toString());
-		System.out.println(s.hashCode());
-		System.out.println(System.identityHashCode(s));
+		System.out.println(s.hashCode());//String class:
+		System.out.println(System.identityHashCode(s)); // hashCode() != identityHashCode()
 		System.out.println("main metho ended");
 
 	}

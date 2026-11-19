@@ -18,13 +18,13 @@ public class TestCollection3 {
 		System.out.println(str);
 		
 		Collection<String> str1=new ArrayList();
-		str1.add("Raju");
+		str1.add("Rajesh");
 		str1.add("Rani");
 		
 		System.out.println(str1);
 		
 		
-		System.out.println(str.containsAll(str1));//true
+		System.out.println(str.containsAll(str1));//false
 		System.out.println(str.containsAll(str));//true
 		
 		Collection<Integer> hs = new HashSet<>();//order not preserved

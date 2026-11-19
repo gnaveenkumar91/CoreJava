@@ -8,7 +8,7 @@ public class TestStrDemo26 {
 	public static void main(String[] args) {
 		String s1 = "race";
 		String s2 = "Care";
-		// conversting string to lowercase
+		// converting string to lowercase
 		s1 = s1.toLowerCase();
 		s2 = s2.toLowerCase();
 		// check two strings are equal or not
@@ -30,7 +30,7 @@ public class TestStrDemo26 {
 		System.out.println(ch2);
 
 		if (Arrays.equals(ch1, ch2)) {
-			System.out.println("rhe given string is anagram");
+			System.out.println("the given string is anagram");
 		} else {
 			System.out.println("the given string is not anagram");
 		}

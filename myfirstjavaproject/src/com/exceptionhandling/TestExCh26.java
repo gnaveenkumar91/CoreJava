@@ -1,5 +1,5 @@
 package com.exceptionhandling;
-
+//FilenotFound and Interupted exception
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;

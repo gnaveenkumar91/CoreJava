@@ -3,7 +3,7 @@ class Animal{
 	String name="monkey";
 }
 class Dog extends Animal{
-	String name="dog";
+	 String name="dog";
 }
 public class TestOpDemo16 {
 

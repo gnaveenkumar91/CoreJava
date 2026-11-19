@@ -6,16 +6,23 @@ public class TestEx14 {
 	public static void main(String[] args) {
 		try {
 			System.out.println("in try");
-			int c = 100 / 2;
-			System.out.println("Srikanth".charAt(c));
+			int c = 100 / 9;//firstpart
+			System.out.println("Srikanth".charAt(c));//secondpart
 
 			System.out.println("Hello");
-		} catch (ArithmeticException ae) {
+		} 
+		
+		catch (ArithmeticException ae) {
 			System.err.println("in catch ae");
 
-		} catch (NullPointerException ne) {
+		} 
+		catch (NullPointerException ne) {
 			System.err.println("in catch ne");
-		}catch(Exception e) {
+		}
+//		catch (StringIndexOutOfBoundsException e) {
+//		    System.err.println("String index problem");
+//		}
+		catch(Exception e) {
 			System.err.println("in Catch E");
 			System.out.println(e.toString());
 		}

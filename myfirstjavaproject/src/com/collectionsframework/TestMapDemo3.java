@@ -26,11 +26,11 @@ public class TestMapDemo3 {
 				map.put(c, 1);
 			}
 		}
-        //System.out.println(map);
-		Set<Entry<Character,Integer>>entries=map.entrySet();
-		for(Entry<Character,Integer>entry:entries) {
-			System.out.println(entry.getKey()+"->"+entry.getValue());
-		}
+        System.out.println(map);
+//		Set<Entry<Character,Integer>>entries=map.entrySet();
+//		for(Entry<Character,Integer>entry:entries) {
+//			System.out.println(entry.getKey()+"->"+entry.getValue());
+//		}
 	}
 
 }

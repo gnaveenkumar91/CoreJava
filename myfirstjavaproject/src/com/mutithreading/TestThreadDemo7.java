@@ -9,7 +9,7 @@ class JThread1 extends Thread {
 			System.out.println("JThread1 : " + i);
 			sum = sum + i;
 		}
-		System.out.println("sum of JThread2 " + sum);
+		System.out.println("sum of JThread1 " + sum);
 
 	}
 }

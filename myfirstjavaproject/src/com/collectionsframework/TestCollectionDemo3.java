@@ -27,7 +27,7 @@ public class TestCollectionDemo3 {
 		num2.add(10);
 		num2.add(20);
 		System.out.println(num2.hashCode());
-		
+		System.out.println("-----------------------------");
 		Collection<String> names1 = new ArrayList();
 		names1.add("ramya");
 		names1.add("raju");

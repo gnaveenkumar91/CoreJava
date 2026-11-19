@@ -4,7 +4,8 @@ public class Student {//we cant give the private to the classes C.E
 	String name;
 	int age;
 	String  course;
-	 Student(){//but we can the private to the constructors.which is used to not created the objects in another class
+	 //private
+	Student(){//but we can the private to the constructors.which is used to not created the objects in another class
 		System.out.println("no arg constructor");
 		name="unknow";
 		age=21;

@@ -26,7 +26,7 @@ public class TestMapDemo2 {
 	for(Entry<String,String> entry:entries) {
 		System.out.println(entry.getKey()+"->"+entry.getValue() );
 	}
-	//System.out.println(map.entrySet());
+	System.out.println(map.entrySet());
 	
     System.out.println("********************");
 	System.out.println(map);

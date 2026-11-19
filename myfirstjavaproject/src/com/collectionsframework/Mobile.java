@@ -1,5 +1,5 @@
 package com.collectionsframework;
-
+//Comparator
 public class Mobile {
 	String model;
 	String brand;

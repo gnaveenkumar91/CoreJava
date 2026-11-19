@@ -2,7 +2,7 @@ package com.collectionsframework;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-
+//ConcurrentHashMap
 public class TestMapDemo6 {
 
 	public static void main(String[] args) {

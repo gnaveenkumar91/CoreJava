@@ -12,7 +12,7 @@ public class TestStreamDemo4 {
 		
 		
 		long count=Stream.of("apple","banana","cherry","Orange")
-						 .filter(s->s.contains("a"))
+						  .filter(s->s.contains("a"))
 						 .count();
 		System.out.println(count);
 				

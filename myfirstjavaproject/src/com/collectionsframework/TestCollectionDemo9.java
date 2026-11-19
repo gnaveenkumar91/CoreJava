@@ -15,13 +15,15 @@ public class TestCollectionDemo9 {
 		l1.add("spring boot");
 		l1.add("microservices");
 		l1.add("j2se");
+		l1.add("j2se");
 		l1.add("j2ee");
 		
 		System.out.println(l1.subList(0, 3));
 		
 		System.out.println(l1.indexOf("j2se"));// 0
-		System.out.println(l1.lastIndexOf("j2se"));// 5
-
+		System.out.println(l1.lastIndexOf("j2se"));// last occurrence of that element 6
+		
+		
 		System.out.println("********************");
 		Iterator<String> i1 = l1.iterator();
 		while (i1.hasNext()) {
