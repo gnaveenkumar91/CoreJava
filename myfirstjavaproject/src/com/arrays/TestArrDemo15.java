@@ -1,7 +1,7 @@
 package com.arrays;
 
 import java.util.Scanner;
-//array rotation right to left
+//array rotation right
 public class TestArrDemo15 {
 static void rotationArrayRtoL(int[] arr, int r) {
 	int s=0;

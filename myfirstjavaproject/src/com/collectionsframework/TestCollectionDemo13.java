@@ -9,7 +9,7 @@ public class TestCollectionDemo13 {
 	public static void main(String[] args) {
 
 		Vector<Integer> v = new Vector<>();
-		v.addElement(10);
+		v.add(10);
 		v.addElement(18);
 		v.addElement(15);
 		v.addElement(12);

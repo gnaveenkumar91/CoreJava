@@ -9,8 +9,8 @@ public class TestEx21 {
 		System.out.println("main method started");
 		try {
 			System.out.println("in try");
-			//return;
-			System.out.println(10/0);
+			return;
+			//System.out.println(10/0);
 		} catch (Exception e) {
 			System.err.println("in catch");
 			System.err.println(e.getMessage());

@@ -21,13 +21,13 @@ public class TestDemo1 {
 
 	public static void main(String[] args) {
 //		In1 t= new  Test();
-//		t.hello();
+//	t.hello();
 		
 		In1 t =() -> {
 			System.out.println("hi");
 		};
 	
-
+         t.hello();
 	}
 
 }

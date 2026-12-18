@@ -7,7 +7,7 @@ import java.util.Collection;
 public class TestCollectionDemo2 {
 
 	public static void main(String[] args) {
-		Collection<String> boys=new ArrayList();
+		Collection<String> boys=new ArrayList<>();
 		boys.add("jay");
 		boys.add("sai");
 		boys.add("kalyan");

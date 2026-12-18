@@ -1,6 +1,6 @@
 package com.stringhandling;
 
-public class TestStrDemo6 {
+public class TestStrDemo6  {
 
 	public static void main(String[] args) {
 		System.out.println("main method started");

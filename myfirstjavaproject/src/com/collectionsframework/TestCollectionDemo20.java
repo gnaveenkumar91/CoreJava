@@ -17,6 +17,7 @@ public class TestCollectionDemo20 {
 		ns.add(500);
 		ns.add(250);
 		ns.add(150);
+	
 		
 		
 		//Returns the least element in this set greater than or equal to 

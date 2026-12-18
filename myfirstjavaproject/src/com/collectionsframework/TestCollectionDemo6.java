@@ -16,7 +16,7 @@ public class TestCollectionDemo6 {
        l.add(7);
        l.add(45);
        l.add(1,8);//add at specific index
-       //System.out.println(l);
+      // System.out.println(l);
        
        l.set(2, null);//replace element
        

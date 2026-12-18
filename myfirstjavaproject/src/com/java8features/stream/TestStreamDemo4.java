@@ -8,7 +8,7 @@ import java.util.stream.Stream;
 public class TestStreamDemo4 {
 
 	public static void main(String[] args) {
-		System.out.println("main metho started");
+		System.out.println("main method started");
 		
 		
 		long count=Stream.of("apple","banana","cherry","Orange")

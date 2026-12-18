@@ -3,7 +3,7 @@ package com.exceptionhandling;
 public class TestEx6 {
 
 	public static void main(String[] args) {
-		System.out.println("main memthod started");
+		System.out.println("main method started");
 		String name="srikanth";
 		System.out.println(name.length());
 		

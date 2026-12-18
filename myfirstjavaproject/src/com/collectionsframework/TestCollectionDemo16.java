@@ -16,8 +16,10 @@ public class TestCollectionDemo16 {
 		s1.add(68);//16)68(-->4
 		s1.add(null);
 	    //System.out.println(s1.add(null));
-		//System.out.println(	s1.add(68));//if we add duplicate elements we will get any error but its retrun false
+		//System.out.println(	s1.add(68));//if we add duplicate elements we will not get any error but its retrun false
 		System.out.println(s1);// 32 1 51 3 68 5 10
+		
+		System.out.println("_----------------------------------");
 		Set<String> s = new HashSet<>();
 		System.out.println(s.add("j2ee"));//if we add duplicate elements we will get any error but its retrun false
 		System.out.println(s.add("j2ee"));

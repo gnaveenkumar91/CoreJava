@@ -7,7 +7,7 @@ public class TestEx9 {
 		System.out.println("main method started");
 		String s = "srikanth";// 8
 		try {
-			System.out.println(s.charAt(10));
+			System.out.println(s.charAt(8));
 		} catch (StringIndexOutOfBoundsException e) {
 			System.err.println("in catch");
 			System.err.println(e.toString());
